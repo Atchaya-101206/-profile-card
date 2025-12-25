@@ -1,0 +1,34 @@
+body{
+    justify-content: center;
+}
+.name{
+    text-align: center;
+}
+.img,.para{
+    text-align: center;
+}
+.button{
+    color: azure;
+    text-align: center;
+    text-decoration: none;
+}
+.card{
+    margin: 200px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(216, 214, 214, 0.799);
+    object-fit: cover;
+    width: 300px;
+    /* align-items: center; */
+
+    display: inline-block;
+   
+}
+.cover{
+    background-color:darkgrey;
+}
+button:hover{
+    background-color: black;
+    opacity: 0.1;
+}
